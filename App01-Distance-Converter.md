@@ -55,7 +55,7 @@ The student should add a Class diagram of their completed App01 here
 
 Required Screen Shots
 Screen Shot 1
-One Sample Conversion with valid data The student must replace this screen shot with a similar one containing their name.
+![](https://github.com/BNU-Comp-Shawn/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test.jpg.png)
 
 Screen Shot
 
